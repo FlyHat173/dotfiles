@@ -46,3 +46,4 @@ background-opacity = 0.95
 theme = solarized-osaka
 font-family = JetBrainsMono-Bold
 font-size = 14
+maximize = true
